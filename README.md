@@ -17,6 +17,7 @@
 | [0001-two-sum](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0349-intersection-of-two-arrays) |
+| [0387-first-unique-character-in-a-string](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0387-first-unique-character-in-a-string) |
 ## Database
 |  |
 | ------- |
@@ -52,6 +53,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0169-majority-element) |
+| [0387-first-unique-character-in-a-string](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0387-first-unique-character-in-a-string) |
 | [0561-array-partition](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0561-array-partition) |
 ## Divide and Conquer
 |  |
@@ -69,4 +71,12 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0075-sort-colors) |
+## String
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0387-first-unique-character-in-a-string) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
