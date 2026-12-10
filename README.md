@@ -75,6 +75,7 @@
 ## String
 |  |
 | ------- |
+| [0006-zigzag-conversion](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0006-zigzag-conversion) |
 | [0387-first-unique-character-in-a-string](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0387-first-unique-character-in-a-string) |
 ## Queue
 |  |
