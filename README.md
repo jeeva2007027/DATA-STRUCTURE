@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0169-majority-element) |
 | [0561-array-partition](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0561-array-partition) |
 | [0896-monotonic-array](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0896-monotonic-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0977-squares-of-a-sorted-array) |
@@ -12,6 +13,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0169-majority-element) |
 ## Database
 |  |
 | ------- |
@@ -31,6 +33,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0169-majority-element) |
 | [0561-array-partition](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0561-array-partition) |
 | [0977-squares-of-a-sorted-array](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0977-squares-of-a-sorted-array) |
 ## Greedy
@@ -40,5 +43,14 @@
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0169-majority-element) |
 | [0561-array-partition](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0561-array-partition) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
