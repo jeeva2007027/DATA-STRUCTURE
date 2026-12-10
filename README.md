@@ -80,4 +80,8 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0387-first-unique-character-in-a-string) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
