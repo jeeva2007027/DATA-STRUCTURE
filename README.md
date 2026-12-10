@@ -35,6 +35,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0075-sort-colors](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0075-sort-colors) |
 | [0349-intersection-of-two-arrays](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0349-intersection-of-two-arrays) |
 | [0977-squares-of-a-sorted-array](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0977-squares-of-a-sorted-array) |
@@ -76,6 +77,7 @@
 |  |
 | ------- |
 | [0006-zigzag-conversion](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0006-zigzag-conversion) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0387-first-unique-character-in-a-string) |
 ## Queue
 |  |
@@ -85,4 +87,20 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0009-palindrome-number) |
+## String Matching
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Z Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 <!---LeetCode Topics End-->
