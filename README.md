@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0001-two-sum) |
 | [0075-sort-colors](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0169-majority-element) |
+| [0349-intersection-of-two-arrays](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0349-intersection-of-two-arrays) |
 | [0561-array-partition](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0561-array-partition) |
 | [0896-monotonic-array](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0896-monotonic-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0977-squares-of-a-sorted-array) |
@@ -15,6 +16,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0169-majority-element) |
+| [0349-intersection-of-two-arrays](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0349-intersection-of-two-arrays) |
 ## Database
 |  |
 | ------- |
@@ -23,6 +25,7 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0278-first-bad-version) |
+| [0349-intersection-of-two-arrays](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0349-intersection-of-two-arrays) |
 ## Interactive
 |  |
 | ------- |
@@ -31,12 +34,14 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0075-sort-colors) |
+| [0349-intersection-of-two-arrays](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0349-intersection-of-two-arrays) |
 | [0977-squares-of-a-sorted-array](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0169-majority-element) |
+| [0349-intersection-of-two-arrays](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0349-intersection-of-two-arrays) |
 | [0561-array-partition](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0561-array-partition) |
 | [0977-squares-of-a-sorted-array](https://github.com/jeeva2007027/DATA-STRUCTURE/tree/master/0977-squares-of-a-sorted-array) |
 ## Greedy
